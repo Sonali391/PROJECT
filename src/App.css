@@ -1,0 +1,261 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #2E1A47; /* Dark purple background */
+  color: #F8F5F2; /* Light grey text */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+.App {
+  width: 100%;
+  max-width: 1200px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Preloader */
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.preloader-video {
+  width: 60%;
+  max-width: 600px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1B0F3A;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.navbar .logo {
+  font-size: 2em;
+  font-weight: bold;
+  color: #B39DDB;
+}
+
+.search-container {
+  width: 300px;
+}
+
+.search-bar {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #B39DDB;
+  border-radius: 4px;
+  font-size: 1rem;
+  background-color: #1B0F3A;
+  color: #F8F5F2;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li {
+  font-size: 1.2rem;
+}
+
+.nav-links li a {
+  color: #F8F5F2;
+  text-decoration: none;
+}
+
+.nav-links li a:hover {
+  color: #B39DDB;
+}
+
+/* Gallery */
+.gallery {
+  text-align: center;
+}
+
+.slick-slider {
+  margin-top: 20px;
+}
+
+.image-container {
+  cursor: pointer;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0 10px;
+}
+
+.gallery-image {
+  width: 400px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Genres */
+.book-genres {
+  margin-top: 40px;
+}
+
+.genre-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+.genre-item {
+  background-color: #B39DDB;
+  color: #2E1A47;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.2rem;
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.genre-item:hover {
+  transform: scale(1.05);
+}
+
+/* Book Recommendations */
+.book-recommendations {
+  margin-top: 40px;
+}
+
+.recommended-books {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.book-card {
+  background-color: #B39DDB;
+  color: #2E1A47;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.book-card:hover {
+  transform: scale(1.05);
+}
+
+.book-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.book-card p {
+  font-size: 1rem;
+  color: #5A4B73;
+}
+
+/* Modal for Book Info */
+.info-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: #F8F5F2;
+  padding: 30px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 600px;
+  width: 100%;
+}
+
+.modal-content h3 {
+  font-size: 2rem;
+  color: #2E1A47;
+}
+
+.modal-content p {
+  font-size: 1.2rem;
+  color: #5A4B73;
+  margin-top: 20px;
+}
+
+/* Modal for Image */
+.image-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-image {
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+}
+
+.modal-info {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.modal-info h3 {
+  font-size: 2rem;
+}
+
+.modal-info p {
+  font-size: 1.2rem;
+}
+/* Book Recommendations Section */
+.book-recommendations {
+  margin-bottom: 50px; /* Add space at the bottom of the recommendations section */
+}
+
+.footer {
+  width: 100%;
+  padding: 20px 0;  /* Adjusted for better padding */
+  text-align: center;  /* Horizontally center the text */
+  background-color: #1B0F3A;
+  color: #F8F5F2;
+  position: relative; /* Ensure it doesn't overlap with content */
+  bottom: 0;
+  left: 0;
+  display: flex;  /* Make it a flex container */
+  justify-content: center;  /* Horizontally center content */
+  align-items: center;  /* Vertically center content */
+  height: 60px;  /* Set a fixed height for the footer */
+  margin-top: 20px; /* Optional: gives a small gap between footer and content */
+}
+
